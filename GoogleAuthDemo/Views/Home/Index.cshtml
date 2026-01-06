@@ -1,0 +1,9 @@
+﻿<h2>Welcome</h2>
+
+<p><b>Name:</b> @User.FindFirst(System.Security.Claims.ClaimTypes.Name)?.Value</p>
+<p><b>Email:</b> @User.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value</p>
+
+@if (User.FindFirst("picture") != null)
+{
+    <img src="@User.FindFirst("picture")!.Value" width="120" />
+}
