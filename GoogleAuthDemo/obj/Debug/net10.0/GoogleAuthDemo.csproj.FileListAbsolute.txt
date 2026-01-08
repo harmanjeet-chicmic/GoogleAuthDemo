@@ -232,3 +232,4 @@ C:\Users\Prachi\Desktop\GoogleAuthDemo\GoogleAuthDemo\obj\Debug\net10.0\refint\G
 C:\Users\Prachi\Desktop\GoogleAuthDemo\GoogleAuthDemo\obj\Debug\net10.0\GoogleAuthDemo.pdb
 C:\Users\Prachi\Desktop\GoogleAuthDemo\GoogleAuthDemo\obj\Debug\net10.0\GoogleAuthDemo.genruntimeconfig.cache
 C:\Users\Prachi\Desktop\GoogleAuthDemo\GoogleAuthDemo\obj\Debug\net10.0\ref\GoogleAuthDemo.dll
+C:\Users\Prachi\Desktop\GoogleAuthDemo\GoogleAuthDemo\obj\Debug\net10.0\GoogleAuthDemo.sourcelink.json

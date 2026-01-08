@@ -11,10 +11,20 @@ using Microsoft.EntityFrameworkCore;
 namespace GoogleAuthDemo.Controllers;
 
 public class AccountController : Controller
-{
+{    
+
+    private readonly ILogger _logger;
+    public AccountController(ILogger logger)
+    {
+        _logger = logger;
+    }
     [HttpGet]
     public IActionResult Login()
-    {
+    {   
+
+        _logger.LogInformation("Login controller hits");
+        _logger.LogWarning("this is warning ");
+
         return Challenge(
             new AuthenticationProperties { RedirectUri = "/" },
             GoogleDefaults.AuthenticationScheme
@@ -26,6 +36,12 @@ public class AccountController : Controller
     {
         await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
         return RedirectToAction("Login");
+    } 
+
+    
+     public  IActionResult GenrateToken(User user)
+    {
+        return Ok("fOR NOW NO JWT");
     }
 } 
 
